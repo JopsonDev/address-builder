@@ -28,29 +28,20 @@ public class AddressBuilder {
         String shippingZip = myScanner.nextLine();
 
         address.append("\n");
-        address.append(fullName);
-        address.append("\n\n");
-        address.append("Billing Adress:");
-        address.append("\n");
-        address.append(billingStreet);
-        address.append("\n");
-        address.append(billingCity);
-        address.append(", ");
-        address.append(billingState);
-        address.append(" ");
-        address.append(billingZip);
-        address.append("\n\n");
-        address.append("Shipping Address:");
-        address.append("\n");
-        address.append(shippingStreet);
-        address.append("\n");
-        address.append(shippingCity);
-        address.append(", ");
-        address.append(shippingState);
-        address.append(" ");
+        address.append(fullName).append("\n\n");
+        address.append("Billing Adress:").append("\n");
+        address.append(billingStreet).append("\n");
+        address.append(billingCity).append(", ");
+        address.append(billingState).append(" ");
+        address.append(billingZip).append("\n\n");
+        address.append("Shipping Address:").append("\n");
+        address.append(shippingStreet).append("\n");
+        address.append(shippingCity).append(", ");
+        address.append(shippingState).append(" ");
         address.append(shippingZip);
 
-        System.out.println(address);
+        String addressString = address.toString();
+        System.out.println(addressString);
 
     }
 }
