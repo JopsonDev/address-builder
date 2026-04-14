@@ -6,7 +6,7 @@ public class AddressBuilder {
         Scanner myScanner = new Scanner(System.in);
 
         System.out.println("Please provide the following information");
-        System.out.println("Full name: ");
+        System.out.print("Full name: ");
         String fullName = myScanner.nextLine();
 
         System.out.print("Billing Street: ");
@@ -14,7 +14,7 @@ public class AddressBuilder {
         System.out.print("Billing City: ");
         String billingCity = myScanner.nextLine();
         System.out.print("Billing State: ");
-        String billingState = myScanner.nextLine();
+        String billingState = myScanner.nextLine().toUpperCase();
         System.out.print("Billing Zip: ");
         String billingZip = myScanner.nextLine();
 
@@ -23,7 +23,7 @@ public class AddressBuilder {
         System.out.print("Shipping City: ");
         String shippingCity = myScanner.nextLine();
         System.out.print("Shipping State: ");
-        String shippingState = myScanner.nextLine();
+        String shippingState = myScanner.nextLine().toUpperCase();
         System.out.print("Shipping Zip: ");
         String shippingZip = myScanner.nextLine();
 
